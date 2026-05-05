@@ -1,0 +1,44 @@
+/* Reset some default styles */
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+
+}
+/* Header */
+header {
+    background-color:#333;
+    color:white;
+    text-align: center;
+    padding: 20px;
+}
+/* Sections */
+section{
+    padding: 20px
+}
+/*Skills list*/
+ul {
+    list-style: square;
+}
+/*Footer*/
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.container {
+    display: flex;
+    flex-direction: column; /* mobile first*/
+    gap: 20px;
+    padding: 20px;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row; /* side by side*/
+        justify-content: space-between;
+    }
+    section {
+        width: 30%;
+    }
+}
